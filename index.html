@@ -9,15 +9,15 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Albert Galimov — APM / AI</title>
-  <meta name="description" content="APM with 2+ years in safety-critical engineering and 1+ year applied AI/ML." />
-  <meta property="og:title" content="Albert Galimov — APM / AI" />
+  <title>Albert Galimov — Systems Test &amp; Integration Engineer</title>
+  <meta name="description" content="Systems Test and Integration Engineer in defense, with experience at NASA and AI research at Apple. M.S. in Computer Science (AI)." />
+  <meta property="og:title" content="Albert Galimov — Systems Test &amp; Integration Engineer" />
   <meta property="og:description" content="Projects, experience and contact." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="preload" href="assets/photo.jpg" as="image" />
+  <link rel="preload" href="assets/headshot.jpg" as="image" />
   <style>
   :root{
     --bg:#070a0f;
@@ -44,7 +44,7 @@
   body{
     font:16px/1.6 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji";
     color:var(--text);
-    background:
+    background: 
       radial-gradient(1200px 600px at 10% -10%, #18223b 0%, transparent 60%),
       radial-gradient(900px 500px at 100% 0%, #101b33 0%, transparent 55%),
       var(--bg);
@@ -72,15 +72,14 @@
   }
   .avatar{
     width: min(43vw, 420px);
+    flex: none;
     height: auto;
+    align-self: flex-start;
     object-fit: cover;
     object-position: center top;
     border-radius: 18px;
     border:2px solid #1e2a47;
     box-shadow:0 14px 38px rgba(0,0,0,.55);
-  }
-  @media (min-width: 980px){
-    .avatar{ position: sticky; top: 24px; }
   }
   .intro{ flex:1; min-width:260px; text-align:left; }
 
@@ -147,13 +146,15 @@
   }
   .exp-header{
     display:grid;
-    grid-template-columns: 1.6fr 1.2fr .9fr .9fr;
+    grid-template-columns: 1.4fr 1.75fr 1.1fr 170px;
     gap:12px;
     align-items:start;
     margin-bottom:10px;
   }
   .exp-role{ font-weight:700; letter-spacing:.2px; }
   .exp-company, .exp-location, .exp-when{ color:var(--muted); }
+  .exp-company{ white-space:nowrap; }
+  .exp-team{ font-size:14px; margin-top:2px; opacity:.85; }
   .exp-meta{ display:flex; flex-wrap:wrap; gap:8px 10px; margin-top:6px; }
   .exp-chip{
     display:inline-flex; align-items:center; gap:6px;
@@ -166,6 +167,7 @@
 
   @media (max-width: 900px){
     .exp-header{ grid-template-columns: 1fr; }
+    .exp-company{ white-space:normal; }
     .exp-company, .exp-location, .exp-when{ margin-top:2px; }
   }
 
@@ -180,7 +182,7 @@
   .seg:hover{ border-color:#2b4474; transform: translateY(-1px) }
   .seg.active{
     border-color:#3b5aa0;
-    background:
+    background: 
       radial-gradient(120% 120% at 0% 0%, rgba(126,240,200,.12), transparent 40%),
       linear-gradient(180deg, #1a2546, #121a32);
   }
@@ -198,7 +200,7 @@
     border:1px solid var(--border);
     border-radius:16px;
     padding:16px 16px 14px 16px;
-    background:
+    background: 
       linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
     box-shadow: var(--shadow);
     overflow:hidden;
@@ -208,7 +210,7 @@
     position:absolute; inset:0;
     border-radius:16px;
     padding-left:4px;
-    background:
+    background: 
       linear-gradient(90deg, rgba(52,211,153,.22), transparent 35%),
       radial-gradient(600px 160px at -10% 50%, rgba(52,211,153,.10), transparent 60%);
     mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
@@ -253,7 +255,7 @@
 
   @media (max-width: 820px){
     .hero{gap:16px; flex-direction:column; align-items:center;}
-    .avatar{ width: min(70vw, 420px); height:auto; border-radius:16px; }
+    .avatar{ width: min(70vw, 420px); height:auto; align-self:center; border-radius:16px; }
     .intro{ width:100%; text-align:left; }
     .badges{ justify-content:flex-start; }
     .links{ justify-items:start; }
@@ -277,49 +279,44 @@
   .topic .head{display:flex;align-items:center;gap:8px;margin-bottom:0}
   .skills{display:grid;gap:10px;max-width:520px;margin-top:6px;padding-left:0;list-style:none}
   .skill{display:block;padding:10px 12px;border:1px solid var(--border);border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02))}
-  .contact-wrap{max-width:100%;width:100%;margin:0;display:block}
-  .contact-desc{color:var(--muted);margin:2px 0 10px}
-  .contact{display:grid;gap:12px}
-  .contact label{font-weight:600}
-  .contact input,.contact textarea{width:100%;padding:14px 16px;border:1px solid var(--border);border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));color:var(--text)}
-  .contact input:focus,.contact textarea:focus{outline:none;box-shadow:0 0 0 4px var(--ring)}
-  .button{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 18px;border-radius:999px;border:1px solid var(--border);background:linear-gradient(180deg, #1a2546, #121a32);color:var(--text);cursor:pointer}
-  .button:hover{border-color:#2b4474;transform:translateY(-1px)}
-  .contact .row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
-  @media (max-width:600px){.contact .row{grid-template-columns:1fr}}
-  .hint{font-size:13px;color:var(--muted)}
-  .req::after{content:" *"; color:#f59e0b}
-  .contact{max-width:100%;margin:0}
-  .contact button{place-self:center}
   .link-panel{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
   .tile{display:flex;align-items:center;gap:10px;padding:14px;border:1px solid var(--border);border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02));text-decoration:none;color:var(--text);box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease}
   .tile:hover{transform:translateY(-2px);border-color:#2b4474}
   .tile .icon{width:20px;height:20px;opacity:.9}
+
+  /* ---- polish ---- */
+  h1{font-size:clamp(30px,4.2vw,46px);line-height:1.1;background:linear-gradient(90deg,#e7ecf3 0%,#8ac0ff 55%,#7ef0c8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .subtitle{font-size:clamp(15px,1.8vw,18px);color:var(--link)}
+  section > h2{display:flex;align-items:center;gap:10px}
+  section > h2::before{content:"";width:6px;height:22px;border-radius:3px;background:linear-gradient(180deg,var(--accent),#6ad9ff)}
+  .focus-card .kicker{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+  .focus-card h3{margin:0 0 6px 0;font-size:18px}
+  .focus-card p{margin:0;font-size:15px}
+  .exp-item{border-left:3px solid #2a406d;transition:border-color .2s ease,transform .2s ease}
+  .exp-item:hover{border-left-color:var(--accent);transform:translateY(-2px)}
+  .exp-role{font-size:17px}
+  .exp-when{white-space:nowrap}
+  .exp-chip,.edu-tag{transition:border-color .2s ease,transform .2s ease}
+  .exp-chip:hover,.edu-tag:hover{border-color:#3b5aa0;transform:translateY(-1px)}
 </style>
 </head>
 <body>
   <header class="container hero">
-    <img class="avatar" src="assets/headshot.jpg" alt="Headshot of Albert Galimov" width="420" height="420" />
+    <img class="avatar" src="assets/headshot.jpg" alt="Headshot of Albert Galimov" />
     <div class="intro">
       <h1>Albert Galimov</h1>
-      <p class="subtitle">Product Manager · AI/ML · Seattle, WA</p>
+      <p class="subtitle">Systems Test &amp; Integration Engineer · Defense</p>
       <div class="badges">
+        <span class="badge">U.S. Navy Reservist</span>
         <span class="badge">
           <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M7 2h4l1 2 1-2h4l-3 5a6 6 0 1 1-4 0L7 2zm5 9.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9z"/>
           </svg>
-          Karate — National Team · European & World medalist
+          Ex-professional karate athlete · 15 years
         </span>
       </div>
 
       <p class="links">
-        <a href="mailto:albert.galimov02@gmail.com" aria-label="Email">
-          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path fill-rule="evenodd" clip-rule="evenodd"
-                  d="M2 6.75A2.75 2.75 0 0 1 4.75 4h14.5A2.75 2.75 0 0 1 22 6.75v10.5A2.75 2.75 0 0 1 19.25 20H4.75A2.75 2.75 0 0 1 2 17.25V6.75Zm2.3-.25 7.7 5.3 7.7-5.3H4.3Zm15.95 1.88-7.6 5.23a1.5 1.5 0 0 1-1.7 0L3.35 8.38v8.87c0 .69.56 1.25 1.25 1.25h14.8c.69 0 1.25-.56 1.25-1.25V8.38Z"/>
-          </svg>
-          albert.galimov02@gmail.com
-        </a>
         <a href="https://www.linkedin.com/in/albert-galimov/" rel="me" aria-label="LinkedIn">
           <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 7.5h4V23h-4V7.5Zm7.5 0h3.84v2.11h.05c.53-1 1.83-2.11 3.77-2.11 4.03 0 4.78 2.65 4.78 6.09V23h-4v-7.1c0-1.69-.03-3.86-2.35-3.86-2.35 0-2.71 1.83-2.71 3.74V23h-4V7.5Z"/></svg>
           LinkedIn
@@ -328,121 +325,63 @@
           <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.42c.58.1.8-.25.8-.56v-2c-3.26.72-3.95-1.4-3.95-1.4-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.73 1.27 3.4.97.1-.76.41-1.27.75-1.56-2.6-.3-5.33-1.3-5.33-5.8 0-1.28.46-2.33 1.2-3.15-.12-.3-.52-1.5.11-3.13 0 0 .98-.31 3.2 1.2a10.9 10.9 0 0 1 5.82 0c2.22-1.5 3.2-1.2 3.2-1.2.63 1.62.23 2.83.11 3.13.75.82 1.2 1.87 1.2 3.15 0 4.5-2.73 5.5-5.34 5.8.42.36.8 1.05.8 2.12v3.14c0 .31.22.66.81.55A11.5 11.5 0 0 0 12 .5Z"/></svg>
           GitHub
         </a>
-        <a href="Albert_Galimov_Resume.pdf" aria-label="Resume PDF">
-          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 2H6.75A2.75 2.75 0 0 0 4 4.75v14.5A2.75 2.75 0 0 0 6.75 22h10.5A2.75 2.75 0 0 0 20 19.25V8l-6-6Zm0 1.5 4.5 4.5H14V3.5ZM7.5 12h9v1.5h-9V12Zm0 3h9v1.5h-9V15Zm0-6h5V10h-5V9Z"/></svg>
-          Resume (PDF)
-        </a>
       </p>
 
       <p class="tagline">
-        Hi, I’m Albert. I’m a master’s student in Computer Science at UMass Amherst (AI). Right now I’m a Machine Learning & Data Visualization intern at NASA Langley. Earlier, I worked with Apple’s AI team on an entity-linking project—our paper was accepted to EMNLP 2025 (Industry). I also work as a research assistant on large language models with PhD students at UMass and the University of Washington. I previously lived in Germany, studied at the Technical University of Kaiserslautern, and worked at the Fraunhofer Institute. Before grad school, I earned my B.S. in Automation Engineering at Ufa State Petroleum Technological University and worked as an automation & control engineer and associate project manager.
+        Hi, I’m Albert. I’m a Systems Test and Integration Engineer working in defense, currently serving as Systems Lead, with about 2 years of full-time engineering experience in test, integration and automation, skilled in Linux and Python, plus data and machine learning work at NASA and AI research at Apple, where our entity-linking paper was accepted to EMNLP 2025 (Industry Track). I also serve as a U.S. Navy Reservist. I hold an M.S. in Computer Science (AI) from UMass Amherst. I previously lived in Germany, studied at the Technical University of Kaiserslautern, and worked at the Fraunhofer Institute. Before grad school, I earned my B.S. in Automation Engineering at Ufa State Petroleum Technological University and worked as an automation and control engineer.
       </p>
     </div>
   </header>
 
   <main class="container">
     <section>
-      <h2>Publications & Projects</h2>
-
-      <div class="segments" role="tablist" aria-label="Project categories">
-        <button class="seg active" role="tab" aria-selected="true" aria-controls="tab-ai" id="tab-ai-btn">Artificial intelligence</button>
-        <button class="seg" role="tab" aria-selected="false" aria-controls="tab-eng" id="tab-eng-btn">Engineering/APM</button>
-      </div>
-      <div id="tab-ai" class="tabpanel" role="tabpanel" aria-labelledby="tab-ai-btn">
-        <div class="grid">
-          <article class="card">
-            <h3>Paper — EMNLP 2025 (Industry, accepted)</h3>
-            <p><em>Leveraging LLMs in Entity Linking via Adaptive Routing &amp; Targeted Reasoning.</em></p>
-            <ul>
-              <li>Co-authored; targeted LLM reasoning to boost entity linking quality.</li>
-              <li><span class="muted">arXiv link: in progress.</span></li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Machine Translation with mT5 &amp; LLaMA</h3>
-            <ul>
-              <li>Developed high-accuracy English–French translation models using mT5 and LLaMA.</li>
-              <li>Improved performance by 8% via fine-tuning techniques.</li>
-              <li>GitHub: <a href="https://github.com/galimov-albert/Machine-translation-with-mT5-and-Llama">link</a></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-      <div id="tab-eng" class="tabpanel hidden" role="tabpanel" aria-labelledby="tab-eng-btn">
-        <div class="grid">
-          <article class="card">
-          <h3>Remote Traffic-Control System for Major Road Reconstruction</h3>
-          <ul>
-            <li>Sustained &gt;99.9% uptime and reduced control latency 20% by specifying interfaces, architecting a secure PLC environment for eight intersections, and establishing 24/7 monitoring with rapid-response playbooks.</li>
-          </ul>
-        </article>
-
-          <article class="card">
-          <h3>Sensor-Based Pedestrian Traffic Signal Control</h3>
-          <ul>
-            <li>Cut unscheduled downtime 15% and pedestrian accidents 10% in one year; led vendor evaluation and procurement of ultrasonic and IR sensors, integrated 40+ units, and created a preventive maintenance checklist.</li>
-          </ul>
-        </article>
-        </div>
-      </div>
-    </section>
-    <section>
       <h2>Experience</h2>
       <div class="exp-list">
 
         <article class="exp-item">
           <div class="exp-header">
-            <div class="exp-role">Machine Learning / Data Visualization Intern</div>
+            <div class="exp-role">Systems Engineer (Systems Lead)</div>
+            <div class="exp-company">General Dynamics Mission Systems</div>
+            <div class="exp-location">Pittsfield, MA</div>
+            <div class="exp-when">Jun 2026 – Present</div>
+          </div>
+          <div class="exp-meta">
+            <span class="exp-chip">Test &amp; Verification</span>
+            <span class="exp-chip">Systems Integration</span>
+            <span class="exp-chip">Integration</span>
+            <span class="exp-chip">Test Automation</span>
+            <span class="exp-chip">Linux</span>
+            <span class="exp-chip">Python / Bash</span>
+          </div>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-header">
+            <div class="exp-role">Data Visualization / ML Engineer Intern</div>
             <div class="exp-company">NASA</div>
             <div class="exp-location">Hampton, VA</div>
-            <div class="exp-when">Aug 2025 – Present</div>
+            <div class="exp-when">Aug 2025 – Dec 2025</div>
           </div>
           <div class="exp-meta">
             <span class="exp-chip">ML</span>
-            <span class="exp-chip">Data Viz</span>
-            <span class="exp-chip">Web app</span>
+            <span class="exp-chip">Data Visualization</span>
+            <span class="exp-chip">Data Analysis</span>
+            <span class="exp-chip">Anomaly Detection</span>
+            <span class="exp-chip">SQL</span>
           </div>
         </article>
 
         <article class="exp-item">
           <div class="exp-header">
-            <div class="exp-role">AI Research Assistant</div>
-            <div class="exp-company">University of Washington</div>
-            <div class="exp-location">Seattle, WA</div>
-            <div class="exp-when">Aug 2025 – Present</div>
-          </div>
-          <div class="exp-meta">
-            <span class="exp-chip">LLMs</span>
-            <span class="exp-chip">Evaluation</span>
-            <span class="exp-chip">Research</span>
-          </div>
-        </article>
-
-        <article class="exp-item">
-          <div class="exp-header">
-            <div class="exp-role">AI Research Assistant</div>
-            <div class="exp-company">University of Massachusetts</div>
-            <div class="exp-location">Amherst, MA</div>
-            <div class="exp-when">Aug 2025 – Present</div>
-          </div>
-          <div class="exp-meta">
-            <span class="exp-chip">LLMs</span>
-            <span class="exp-chip">Evaluation</span>
-            <span class="exp-chip">Research</span>
-          </div>
-        </article>
-
-        <article class="exp-item">
-          <div class="exp-header">
-            <div class="exp-role">AI Research Extern</div>
+            <div class="exp-role">AI/ML Research Extern</div>
             <div class="exp-company">Apple Inc. &amp; UMass</div>
-            <div class="exp-location">Seattle, WA</div>
+            <div class="exp-location">Seattle, WA (Remote)</div>
             <div class="exp-when">Jan 2025 – Jul 2025</div>
           </div>
           <div class="exp-meta">
             <span class="exp-chip">ML</span>
             <span class="exp-chip">LLMs</span>
+            <span class="exp-chip">AI Integration</span>
             <span class="exp-chip">EMNLP 2025</span>
           </div>
         </article>
@@ -451,27 +390,28 @@
           <div class="exp-header">
             <div class="exp-role">Student Research Assistant</div>
             <div class="exp-company">Fraunhofer ITWM</div>
-            <div class="exp-location">Kaiserslautern, Germany</div>
-            <div class="exp-when">Apr 2022 – Aug 2022</div>
+            <div class="exp-location">Germany</div>
+            <div class="exp-when">May 2022 – Aug 2022</div>
           </div>
           <div class="exp-meta">
-            <span class="exp-chip">Software Eng</span>
-            <span class="exp-chip">Research</span>
+            <span class="exp-chip">Software</span>
+            <span class="exp-chip">C++</span>
             <span class="exp-chip">SQL</span>
+            <span class="exp-chip">Research</span>
           </div>
         </article>
 
         <article class="exp-item">
           <div class="exp-header">
-            <div class="exp-role">Automation Engineer/APM</div>
+            <div class="exp-role">Automation and Control Engineer</div>
             <div class="exp-company">Ufagorsvet</div>
-            <div class="exp-location">Ufa, Russia</div>
-            <div class="exp-when">Sep 2020 – Mar 2022</div>
+            <div class="exp-location">Russia</div>
+            <div class="exp-when">Oct 2020 – Feb 2022</div>
           </div>
           <div class="exp-meta">
             <span class="exp-chip">Automation</span>
-            <span class="exp-chip">PLC</span>
-            <span class="exp-chip">Management</span>
+            <span class="exp-chip">Sensors</span>
+            <span class="exp-chip">Hardware Integration</span>
           </div>
         </article>
 
@@ -492,8 +432,8 @@
               <p class="edu-sub">Amherst, MA • MS in Computer Science (AI)</p>
             </div>
             <div class="edu-meta">
-              <span>Sep 2023 – Dec 2025</span>
-              <span>GPA: 3.93 / 4.0</span>
+              <span>Sep 2023 – Feb 2026</span>
+              <span>GPA: 3.94 / 4.0</span>
             </div>
           </div>
           <div class="edu-tags" aria-label="Key focus areas">
@@ -535,7 +475,7 @@
             </div>
             <div>
               <h3 class="edu-title">Ufa State Petroleum Technological University</h3>
-              <p class="edu-sub">Ufa, Russia • BS in Automation Engineering</p>
+              <p class="edu-sub">Ufa, Russia • BS in Automation and Control Engineering</p>
             </div>
             <div class="edu-meta">
               <span>Sep 2016 – Jul 2020</span>
@@ -553,9 +493,94 @@
       </div>
     </section>
     <section>
+      <h2>Projects</h2>
+
+      <div class="segments" role="tablist" aria-label="Project categories">
+        <button class="seg active" role="tab" aria-selected="true" aria-controls="tab-ai" id="tab-ai-btn">AI & Software</button>
+        <button class="seg" role="tab" aria-selected="false" aria-controls="tab-eng" id="tab-eng-btn">Engineering</button>
+      </div>
+      <div id="tab-ai" class="tabpanel" role="tabpanel" aria-labelledby="tab-ai-btn">
+        <div class="grid">
+          <article class="card">
+            <h3>NASA: Anomaly Detection &amp; Data Visualization</h3>
+            <ul>
+              <li>Built dashboards that help engineers review and maintain aerospace systems faster.</li>
+              <li>Developed an AI/ML anomaly-detection pipeline on sensor data using SQL, improving accuracy by 4% over the previous model.</li>
+              <li><span class="muted">Project: <a href="NASA_Project.pdf" target="_blank" rel="noopener">link</a></span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Apple: Entity Linking Pipeline (EMNLP 2025)</h3>
+            <p><em>Industry track paper (Accepted).</em></p>
+            <ul>
+              <li>Co-authored; targeted LLM reasoning to boost entity linking quality.</li>
+              <li>Reduced inference costs by 50% and improved accuracy by +2.5pp through adaptive routing.</li>
+              <li><span class="muted">arXiv: <a href="https://arxiv.org/pdf/2510.20098" target="_blank" rel="noopener">link</a></span></li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Machine Translation with mT5 &amp; LLaMA</h3>
+            <ul>
+              <li>Developed high-accuracy English–French translation models using mT5 and LLaMA.</li>
+              <li>Improved performance by 8% over baseline via specialized fine-tuning techniques.</li>
+              <li><span class="muted">Project: <a href="MT_project.pdf" target="_blank" rel="noopener">link</a></span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+      <div id="tab-eng" class="tabpanel hidden" role="tabpanel" aria-labelledby="tab-eng-btn">
+        <div class="grid">
+          <article class="card">
+          <h3>Remote Traffic-Control System for Major Road Reconstruction</h3>
+          <ul>
+            <li>Sustained &gt;99.9% uptime and reduced control latency 20% by specifying interfaces, architecting a secure PLC environment for eight intersections, and establishing 24/7 monitoring with rapid-response playbooks.</li>
+          </ul>
+        </article>
+
+          <article class="card">
+          <h3>Sensor-Based Pedestrian Traffic Signal Control</h3>
+          <ul>
+            <li>Cut unscheduled downtime 15% and pedestrian accidents 10% in one year; led vendor evaluation and procurement of ultrasonic and IR sensors, integrated 40+ units, and created a preventive maintenance checklist.</li>
+          </ul>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <p class="muted" style="margin:.2rem 0 0">Technical</p>
+      <div class="edu-tags">
+        <span class="edu-tag">Test &amp; Verification (V&amp;V)</span>
+        <span class="edu-tag">Test Planning</span>
+        <span class="edu-tag">Requirements Management</span>
+        <span class="edu-tag">Root Cause Analysis</span>
+        <span class="edu-tag">Systems Integration</span>
+        <span class="edu-tag">Test Automation</span>
+        <span class="edu-tag">Electronics Troubleshooting</span>
+        <span class="edu-tag">AI/ML</span>
+        <span class="edu-tag">Data Analysis &amp; Visualization</span>
+      </div>
+      <p class="muted" style="margin:.9rem 0 0">Programming &amp; Tools</p>
+      <div class="edu-tags">
+        <span class="edu-tag">Python</span>
+        <span class="edu-tag">Bash</span>
+        <span class="edu-tag">Linux</span>
+        <span class="edu-tag">SQL</span>
+        <span class="edu-tag">MATLAB</span>
+        <span class="edu-tag">C++ (working knowledge)</span>
+        <span class="edu-tag">Git</span>
+        <span class="edu-tag">Jira</span>
+        <span class="edu-tag">IBM DOORS</span>
+        <span class="edu-tag">Google Cloud (BigQuery)</span>
+        <span class="edu-tag">AutoCAD (coursework)</span>
+      </div>
+    </section>
+    <section>
       <h2>Awards &amp; Distinctions</h2>
       <ul>
-        <li>World &amp; European karate medalist (black belt, 16+ years); team captain &amp; junior coach/mentor.</li>
+        <li>World &amp; European karate medalist (black belt, 15+ years); team captain &amp; junior coach/mentor.</li>
         <li>Government scholarship for Academic Excellence — best student among ~10,000.</li>
         <li>Scientific society scholarship named after Prof. Kolovertnov for high achievements in study and research work.</li>
         <li>State scholarship for high achievements in study and research work.</li>
@@ -577,29 +602,8 @@
       <div class="topics">
         <article class="topic">
           <div class="head">
-            <svg class="ticon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Zm3 1h10v8H7V8Z"/></svg>
-            <h3>Product Management</h3>
-          </div>
-        </article>
-
-        <article class="topic">
-          <div class="head">
-            <svg class="ticon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18v4H3V5Zm0 6h11v8H3v-8Zm13 0h5v8h-5v-8Z"/></svg>
-            <h3>Project Management</h3>
-          </div>
-        </article>
-
-        <article class="topic">
-          <div class="head">
             <svg class="ticon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 3h8l3 3v12l-3 3H8l-3-3V6l3-3Zm4 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm0 8c-3.33 0-6 1.34-6 3v1h12v-1c0-1.66-2.67-3-6-3Z"/></svg>
             <h3>Artificial Intelligence</h3>
-          </div>
-        </article>
-
-        <article class="topic">
-          <div class="head">
-            <svg class="ticon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 9 8l-6 3 6 3 3 6 3-6 6-3-6-3-3-6Z"/></svg>
-            <h3>Generative AI</h3>
           </div>
         </article>
 
@@ -609,6 +613,28 @@
             <h3>Machine Learning</h3>
           </div>
         </article>
+
+        <article class="topic">
+          <div class="head">
+            <svg class="ticon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.07-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.61-.22l-2.39.96a7 7 0 0 0-1.62-.94l-.36-2.54a.5.5 0 0 0-.5-.42h-3.84a.5.5 0 0 0-.5.42l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.5.5 0 0 0-.61.22L2.74 8.84a.5.5 0 0 0 .12.64l2.03 1.58c-.05.31-.07.63-.07.94s.02.63.07.94l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32c.13.22.39.31.61.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.26.42.5.42h3.84c.25 0 .46-.18.5-.42l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.09.48 0 .61-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58ZM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2Z"/></svg>
+            <h3>Automation</h3>
+          </div>
+        </article>
+
+        <article class="topic">
+          <div class="head">
+            <svg class="ticon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7Zm3 1h10v8H7V8Z"/></svg>
+            <h3>Test &amp; Verification</h3>
+          </div>
+        </article>
+
+        <article class="topic">
+          <div class="head">
+            <svg class="ticon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5h18v4H3V5Zm0 6h11v8H3v-8Zm13 0h5v8h-5v-8Z"/></svg>
+            <h3>Systems Integration</h3>
+          </div>
+        </article>
+
         <article class="topic">
           <div class="head">
             <svg class="ticon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.23 4.46 3.06 5.64.35.23.54.65.54 1.07V17h6v-1.29c0-.42.19-.84.54-1.07A7 7 0 0 0 19 9a7 7 0 0 0-7-7Zm-3 19h6v-1H9v1Z"/></svg>
@@ -620,16 +646,6 @@
     <section aria-labelledby="connect">
       <h2 id="connect">Connect</h2>
       <div class="link-panel">
-        <a class="tile" href="mailto:albert.galimov02@gmail.com" aria-label="Email">
-          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path fill-rule="evenodd" clip-rule="evenodd"
-                  d="M2 6.75A2.75 2.75 0 0 1 4.75 4h14.5A2.75 2.75 0 0 1 22 6.75v10.5A2.75 2.75 0 0 1 19.25 20H4.75A2.75 2.75 0 0 1 2 17.25V6.75Zm2.3-.25 7.7 5.3 7.7-5.3H4.3Zm15.95 1.88-7.6 5.23a1.5 1.5 0 0 1-1.7 0L3.35 8.38v8.87c0 .69.56 1.25 1.25 1.25h14.8c.69 0 1.25-.56 1.25-1.25V8.38Z"/>
-          </svg>
-          <div>
-            <div>Email</div>
-            <small class="muted">albert.galimov02@gmail.com</small>
-          </div>
-        </a>
         <a class="tile" href="https://www.linkedin.com/in/albert-galimov/" rel="me" aria-label="LinkedIn">
           <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.5 7.5h4V23h-4V7.5Zm7.5 0h3.84v2.11h.05c.53-1 1.83-2.11 3.77-2.11 4.03 0 4.78 2.65 4.78 6.09V23h-4v-7.1c0-1.69-.03-3.86-2.35-3.86-2.35 0-2.71 1.83-2.71 3.74V23h-4V7.5Z"/></svg>
           <div>
@@ -649,7 +665,7 @@
   </main>
 
   <footer class="container foot">
-    <small>© <span id="y"></span> Albert Galimov · Built with GitHub Pages · Updated: Oct 2025</small>
+    <small>© <span id="y"></span> Albert Galimov · Built with GitHub Pages · Updated: Dec 2026</small>
   </footer>
 
   <script>
